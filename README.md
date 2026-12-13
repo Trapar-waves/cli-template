@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/cli-template
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/cli-template)
@@ -7,13 +11,13 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/cli-template/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
-[中文](/readme/README-CN.md) | [日本語](/readme/README-JP.md) | [Русский язык](/readme/README-RU.md)
-
-> A CLI development template powered by modern tooling, integrating TypeScript, tsup for builds, consola for logging, and other core components to accelerate high-quality CLI project setup.
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
+
+> TypeScript CLI starter with tsup, consola, and picocolors — bundling, logging, and colorized output ready to go.
+
+![CLI Template](assets/readme/hero.svg)
+
+![Features](assets/readme/headers/features.svg)
 
 - **CLI Toolchain:** Integrates `ts-node` (for direct TypeScript execution during development) and `tsup` (for production-grade builds), supporting the full workflow from debugging to deployment.
 - **TypeScript Support:** Full TypeScript configuration (including `tsconfig.json`) with type checking and auto-completion to ensure code maintainability.
@@ -23,7 +27,7 @@
 - **Code Quality:** Integrated ESLint (based on `@antfu/eslint-config`) for automated code style checks, error detection, and best practice enforcement.
 - **Rapid Builds:** `tsup` default configuration supports ESM output, source maps, and type declaration generation, with 30%+ faster build times compared to traditional tools.
 
-## 💻 Tech Stack
+![Tech Stack](assets/readme/headers/tech-stack.svg)
 
 - **Language:** `TypeScript`: Typed superset of JavaScript with static type checking and modern syntax.
 - **Build Tool:** `tsup`: Fast bundler based on esbuild, supporting ESM, CommonJS, and type declaration outputs.
@@ -35,45 +39,30 @@
 
 See the [package.json](package.json) for a full list of dependencies.
 
-![cli-template hero](assets/readme/hero.svg)
+![Getting Started](assets/readme/headers/getting-started.svg)
 
 A production-ready starter for building Node.js CLI tools. Everything is pre-configured — TypeScript compilation, bundling, logging, code quality, and git hooks — so you can focus on writing your CLI logic from the first minute.
 
 ### Prerequisites
 
-Ensure you have the following installed:
-
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, or pnpm)
-
-```bash
-node -v
-npm -v
-```
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
-
-Using `create-trapar-waves` to scaffold a new project:
 
 ```bash
 pnpm create trapar-waves
 ```
 
-Or, if you prefer to manually set up the template:
+Alternative package managers:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Trapar-waves/cli-template.git
-   cd cli-template
-   ```
-2. Install dependencies:
-   ```bash
-   pnpm install
-   # or
-   npm install
-   # or
-   yarn install
-   ```
+```bash
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
+```
+
+Then pick the `cli-template` template, install dependencies with `pnpm install`, and start with `pnpm start`.
 
 ### Development
 
@@ -81,8 +70,6 @@ To run the CLI in development mode with `ts-node`:
 
 ```bash
 pnpm start
-# or
-npm run start
 ```
 
 ### Building
@@ -91,13 +78,49 @@ To build the CLI for production with `tsup`:
 
 ```bash
 pnpm build
-# or
-npm run build
 ```
 
 This will output the compiled JavaScript to the `dist` directory.
 
-## Why This Template?
+![Project Structure](assets/readme/headers/project-structure.svg)
+
+```
+├── bin/
+│   └── run.ts         # CLI entry point
+├── src/
+│   ├── index.ts       # Entry point
+│   ├── logger.ts      # Structured logging with consola
+│   └── markdown.d.ts  # Type declarations
+├── tsup.config.ts     # tsup build configuration
+├── tsconfig.json      # TypeScript configuration
+├── eslint.config.mjs  # ESLint configuration
+└── package.json       # Project dependencies and scripts
+```
+
+## 🧹 Checklist
+
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Choose it when you need |
+|---|---|
+| React Tailwind | the smallest React + Tailwind base |
+| React Mantine Tailwind | ready-made Mantine components plus Tailwind utilities |
+| React TanStack | type-safe routing and server-state caching |
+| React Ant Design Pro | an enterprise admin or dashboard shell |
+| React Three MapLibre | 3D maps on MapLibre |
+| React VisGL MapLibre | large-scale geospatial visualisation with Deck.gl |
+| Vue Tailwind | a minimal Vue 3 base |
+| CLI Template | a Node CLI with bundling and colored logs |
+| LLM Template | a typed AI app with tests |
+
+![Contributing](assets/readme/headers/contributing.svg)
 
 Contributions are welcome and greatly appreciated! Please follow these steps to contribute:
 
@@ -109,17 +132,22 @@ Contributions are welcome and greatly appreciated! Please follow these steps to 
 
 Please ensure your code adheres to the project's linting rules by running `pnpm lint` before committing.
 
+![License](assets/readme/headers/license.svg)
+
+MIT License © 2025 Trapar Waves
+
 ## 👤 Author
 
-- **Rikka:** (admin@rikka.cc)
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
 - **GitHub Profile:** [Muromi-Rikka](https://github.com/Muromi-Rikka)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **Homepage:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **Issues:** [https://github.com/Trapar-waves/cli-template/issues](https://github.com/Trapar-waves/cli-template/issues)
+- **Repository:** https://github.com/Trapar-waves/cli-template
+- **Issues:** https://github.com/Trapar-waves/cli-template/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/cli-template
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/cli-template)
@@ -9,11 +13,13 @@
 
 ---
 
-[English](../README.md) | [中文](/readme/README-CN.md) | [Русский язык](/readme/README-RU.md)
+[English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> 現代的なツールを搭載したCLI開発テンプレートで、TypeScript、tsupビルドツール、consolaログシステム、その他のコアコンポーネントを統合し、高品質なCLIプロジェクトのセットアップを加速します。
+> tsup、consola、picocolors を統合した TypeScript CLI のスターター——バンドル、ログ、カラー出力がすぐ使えます。
 
-## ✨ 特徴
+![CLI Template](../assets/readme/hero.svg)
+
+![Features](../assets/readme/headers/jp/features.svg)
 
 - **CLIツールチェーン:** `ts-node`（開発中のTypeScript直接実行）と`tsup`（本番級ビルド）を統合し、デバッグからデプロイまでのフルワークフローをサポート。
 - **TypeScriptサポート:** 型チェックとオートコンプリート機能を備えた完全なTypeScript設定（`tsconfig.json`を含む）で、コードの保守性を確保。
@@ -23,7 +29,7 @@
 - **コード品質:** `@antfu/eslint-config`に基づくESLintを統合し、自動コードスタイルチェック、エラー検出、ベストプラクティスの適用を実現。
 - **高速ビルド:** `tsup`のデフォルト設定はESM出力、ソースマップ、型宣言生成をサポートし、従来のツールより30%以上高速なビルドを実現。
 
-## 💻 技術スタック
+![Tech Stack](../assets/readme/headers/jp/tech-stack.svg)
 
 - **言語:** `TypeScript`：静的型チェックと現代的な構文を備えたJavaScriptの型付きスーパーセット。
 - **ビルドツール:** `tsup`：esbuildに基づく高速バンドラーで、ESM、CommonJS、型宣言出力をサポート。
@@ -35,9 +41,9 @@
 
 依存関係の完全なリストについては[package.json](package.json)を参照してください。
 
-![cli-template hero](../assets/readme/hero.svg)
-
 以下の手順に従ってプロジェクトをローカルで実行してください。
+
+![Getting Started](../assets/readme/headers/jp/getting-started.svg)
 
 ### 前提条件
 
@@ -97,7 +103,45 @@ npm run build
 
 これにより、コンパイルされた JavaScript が `dist` ディレクトリに出力されます。
 
-## 🤝 コントリビューション
+![Project Structure](../assets/readme/headers/jp/project-structure.svg)
+
+```
+├── bin/
+│   └── run.ts         # CLI エントリーポイント
+├── src/
+│   ├── index.ts       # エントリーポイント
+│   ├── logger.ts      # consola による構造化ログ
+│   └── markdown.d.ts  # 型宣言
+├── tsup.config.ts     # tsup ビルド設定
+├── tsconfig.json      # TypeScript 設定
+├── eslint.config.mjs  # ESLint 設定
+└── package.json       # プロジェクトの依存関係とスクリプト
+```
+
+## 🧹 チェックリスト
+
+- [ ] `package.json` の `name` と `description` を変更する
+- [ ] ページタイトルと favicon を差し替える
+- [ ] `LICENSE` の著作権者を変更する
+- [ ] `release.yml`（npm へ公開されます）と不要な `pages.yml` を削除する
+- [ ] サブパス配下にデプロイする場合は `BASE_PATH` を設定する
+- [ ] サンプルデータを削除する
+
+## 🧭 どれを選ぶか
+
+| テンプレート | こんなときに |
+|---|---|
+| React Tailwind | 最小構成の React + Tailwind ベースが欲しい |
+| React Mantine Tailwind | 既製の Mantine コンポーネントと Tailwind ユーティリティを併用したい |
+| React TanStack | 型安全なルーティングとサーバー状態キャッシュが欲しい |
+| React Ant Design Pro | エンタープライズ向け管理画面の骨組みが欲しい |
+| React Three MapLibre | MapLibre 上で 3D マップを描きたい |
+| React VisGL MapLibre | Deck.gl で大規模な地理空間可視化をしたい |
+| Vue Tailwind | 最小構成の Vue 3 ベースが欲しい |
+| CLI Template | バンドルと色付きログを備えた Node CLI が欲しい |
+| LLM Template | テスト付きの型安全な AI アプリが欲しい |
+
+![Contributing](../assets/readme/headers/jp/contributing.svg)
 
 貢献は歓迎され、非常に高く評価されています！貢献するには以下の手順に従ってください：
 
@@ -109,17 +153,22 @@ npm run build
 
 コミットする前に、`pnpm lint` を実行してコードがプロジェクトの linting ルールに準拠していることを確認してください。
 
-## 👤 Author
+![License](../assets/readme/headers/jp/license.svg)
 
-- **Rikka:** (admin@rikka.cc)
-- **GitHub Profile:** [Muromi-Rikka](https://github.com/Muromi-Rikka)
+MIT License © 2025 Trapar Waves
 
-![技術スタック](../assets/readme/headers/jp/tech-stack.svg)
+## 👤 作者
 
-このプロジェクトは MIT ライセンスの下でライセンスされています - 詳細については [LICENSE](../LICENSE) ファイルを参照してください。
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **GitHub プロフィール：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
-## 🔗 Links
+## 🔗 リンク
 
-- **リポジトリ:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **ホームページ:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **イシュー:** [https://github.com/Trapar-waves/cli-template/issues](https://github.com/Trapar-waves/cli-template/issues)
+- **リポジトリ：** https://github.com/Trapar-waves/cli-template
+- **イシュー：** https://github.com/Trapar-waves/cli-template/issues
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。

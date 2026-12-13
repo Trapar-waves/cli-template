@@ -2,14 +2,14 @@
   "name": "@trapar-waves/cli-template",
   "version": "2.0.2",
   "packageManager": "pnpm@12.29.0",
-  "description": "A CLI template with TypeScript, tsup, consola, destr, and picocolors, offering efficient builds, logging, data parsing, and colorful output, with ESLint for quality.",
+  "description": "TypeScript CLI starter with tsup, consola, and picocolors — bundling, logging, and colorized output ready to go.",
   "author": {
-    "email": "admin@rikka.cc",
     "name": "Rikka",
+    "email": "admin@rikka.cc",
     "url": "https://github.com/Muromi-Rikka"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Trapar-waves/cli-template",
+  "homepage": "https://trapar-waves.github.io/website/templates/cli-template/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Trapar-waves/cli-template.git"

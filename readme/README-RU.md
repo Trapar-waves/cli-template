@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/cli-template
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/cli-template)
@@ -9,11 +13,13 @@
 
 ---
 
-[English](../README.md) | [中文](/readme/README-CN.md) | [日本語](/readme/README-JP.md)
-
-> Шаблон разработки CLI на базе современных инструментов, интегрирующий TypeScript, инструмент сборки tsup, систему логирования consola и другие ядровые компоненты для ускорения настройки высококачественных CLI-проектов.
-
 [English](../README.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
+
+> TypeScript-стартер для CLI с tsup, consola и picocolors — сборка, логи и цветной вывод готовы к работе.
+
+![CLI Template](../assets/readme/hero.svg)
+
+![Features](../assets/readme/headers/ru/features.svg)
 
 - **Инструментарий CLI:** Интегрирует `ts-node` (для прямого выполнения TypeScript во время разработки) и `tsup` (для сборки уровня производства), поддерживая весь рабочий процесс от отладки до развертывания.
 - **Поддержка TypeScript:** Полная конфигурация TypeScript (включая `tsconfig.json`) с проверкой типов и автодополнением для обеспечения поддерживаемости кода.
@@ -23,7 +29,7 @@
 - **Качество кода:** Интегрированный ESLint (основанный на `@antfu/eslint-config`) для автоматической проверки стиля кода, обнаружения ошибок и обеспечения соблюдения лучших практик.
 - **Быстрые сборки:** Конфигурация по умолчанию `tsup` поддерживает вывод ESM, исходные карты и генерацию объявлений типов, с более чем на 30% быстрее временем сборки по сравнению с традиционными инструментами.
 
-## 💻 Технологический стек
+![Tech Stack](../assets/readme/headers/ru/tech-stack.svg)
 
 - **Язык:** `TypeScript`：Типизированный суперсет JavaScript с статической проверкой типов и современным синтаксисом.
 - **Инструмент сборки:** `tsup`：Быстрый бандлер на основе esbuild, поддерживающий вывод ESM, CommonJS и объявлений типов.
@@ -35,9 +41,9 @@
 
 Полный список зависимостей см. в [package.json](package.json).
 
-![cli-template hero](../assets/readme/hero.svg)
-
 Следуйте этим инструкциям, чтобы запустить проект локально.
+
+![Getting Started](../assets/readme/headers/ru/getting-started.svg)
 
 ### Предварительные требования
 
@@ -97,7 +103,45 @@ npm run build
 
 Это приведет к выводу скомпилированного JavaScript в каталог `dist`.
 
-## 🤝 Участие в разработке
+![Project Structure](../assets/readme/headers/ru/project-structure.svg)
+
+```
+├── bin/
+│   └── run.ts         # Точка входа CLI
+├── src/
+│   ├── index.ts       # Точка входа
+│   ├── logger.ts      # Структурированное логирование на consola
+│   └── markdown.d.ts  # Объявления типов
+├── tsup.config.ts     # Конфигурация сборки tsup
+├── tsconfig.json      # Конфигурация TypeScript
+├── eslint.config.mjs  # Конфигурация ESLint
+└── package.json       # Зависимости и скрипты проекта
+```
+
+## 🧹 Чек-лист
+
+- [ ] Измените `name` и `description` в `package.json`
+- [ ] Замените заголовок страницы и favicon
+- [ ] Укажите своего правообладателя в `LICENSE`
+- [ ] Удалите `release.yml` (он публикует пакет в npm) и ненужный `pages.yml`
+- [ ] Задайте `BASE_PATH`, если сайт разворачивается по подпути
+- [ ] Удалите демонстрационные данные
+
+## 🧭 Какой шаблон выбрать
+
+| Шаблон | Когда выбирать |
+|---|---|
+| React Tailwind | нужен минимальный каркас React + Tailwind |
+| React Mantine Tailwind | нужны готовые компоненты Mantine вместе с утилитами Tailwind |
+| React TanStack | нужны типобезопасный роутинг и кэш серверного состояния |
+| React Ant Design Pro | нужен корпоративный каркас админки или дашборда |
+| React Three MapLibre | нужны 3D-карты на MapLibre |
+| React VisGL MapLibre | нужна масштабная геовизуализация на Deck.gl |
+| Vue Tailwind | нужен минимальный каркас Vue 3 |
+| CLI Template | нужен CLI на Node с бандлингом и цветными логами |
+| LLM Template | нужно типизированное AI-приложение с тестами |
+
+![Contributing](../assets/readme/headers/ru/contributing.svg)
 
 Вклад в проект приветствуется и очень ценится! Чтобы внести вклад, следуйте этим шагам:
 
@@ -109,21 +153,22 @@ npm run build
 
 Перед коммитом убедитесь, что ваш код соответствует правилам линтинга проекта, запустив `pnpm lint`.
 
-## 👤 Author
+![License](../assets/readme/headers/ru/license.svg)
 
-- **Rikka:** (admin@rikka.cc)
-- **GitHub Profile:** [Muromi-Rikka](https://github.com/Muromi-Rikka)
+MIT License © 2025 Trapar Waves
 
-- **Zero-config TypeScript** —— `tsconfig.json` уже оптимизирован для CLI-разработки, строгий режим включён
-- **Сборка одной командой** —— `pnpm build` генерирует готовый к публикации `dist/run.js`
-- **Рабочий процесс разработки** —— `pnpm start` запускает TypeScript напрямую через ts-node, без этапа сборки
-- **Продакшн-энтри** —— `bin/run` — чистая точка входа Node.js, загружающая скомпилированный код
-- **Автообновление зависимостей** —— бот Renovate автоматически поддерживает зависимости в актуальном состоянии
+## 👤 Автор
 
-Этот проект лицензирован по лицензии MIT - подробности см. в файле [LICENSE](../LICENSE).
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **Профиль GitHub：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
-## 🔗 Links
+## 🔗 Ссылки
 
-- **Репозиторий:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **Домашняя страница:** [https://github.com/Trapar-waves/cli-template](https://github.com/Trapar-waves/cli-template)
-- **Проблемы:** [https://github.com/Trapar-waves/cli-template/issues](https://github.com/Trapar-waves/cli-template/issues)
+- **Репозиторий：** https://github.com/Trapar-waves/cli-template
+- **Проблемы：** https://github.com/Trapar-waves/cli-template/issues
+- **Сайт：** https://trapar-waves.github.io/website/
+- **Документация：** https://trapar-waves.github.io/website/docs/
+
+---
+
+Название вдохновлено волнами трапар из «Эврики 7» — мы просто делаем шаблоны, которые на них катаются.
